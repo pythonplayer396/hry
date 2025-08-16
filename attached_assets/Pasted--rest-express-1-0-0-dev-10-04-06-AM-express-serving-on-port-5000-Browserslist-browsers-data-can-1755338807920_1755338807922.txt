@@ -1,0 +1,63 @@
+> rest-express@1.0.0 dev
+10:04:06 AM [express] serving on port 5000
+Browserslist: browsers data (caniuse-lite) is 10 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+10:04:10 AM [express] GET /api/auth/status 304 in 2ms :: {"authenticated":false,"user":null}
+10:04:10 AM [express] GET /api/server/stats 304 in 0ms :: {"total":1250,"active":350,"staff":25}
+10:04:30 AM [express] GET /api/server/stats 304 in 0ms :: {"total":1250,"active":350,"staff":25}
+10:04:30 AM [express] GET /api/auth/status 304 in 1ms :: {"authenticated":false,"user":null}
+10:04:32 AM [express] GET /api/auth/discord 302 in 2ms
+Exchanging code for token...
+Token exchange params: {
+  client_id: '1401262869752057966',
+  grant_type: 'authorization_code',
+  redirect_uri: 'http://localhost:5000/callback',
+  code: '9h2OJJYBW4...'
+}
+Token exchange failed:
+Error message: Request failed with status code 400
+Response status: 400
+Response data: {
+  "error": "invalid_grant",
+  "error_description": "Invalid \"redirect_uri\" in request."
+}
+Response headers: Object [AxiosHeaders] {
+  date: 'Sat, 16 Aug 2025 10:04:39 GMT',
+  'content-type': 'application/json',
+  'content-length': '87',
+  connection: 'keep-alive',
+  'cache-control': 'no-store',
+  pragma: 'no-cache',
+  'set-cookie': [
+    '__dcfduid=6bd579b47a8811f08166920e130a08be; Expires=Thu, 15-Aug-2030 10:04:39 GMT; Max-Age=157680000; Secure; HttpOnly; Path=/; SameSite=Lax',
+    '__sdcfduid=6bd579b47a8811f08166920e130a08be0c18d09708ffe3756c0b7ecc247bc15b35a33400c5035b999b6e313ec289250a; Expires=Thu, 15-Aug-2030 10:04:39 GMT; Max-Age=157680000; Secure; HttpOnly; Path=/; SameSite=Lax',
+    '__cfruid=46642d50e1e7e0b36566f8f933803067c05c32d2-1755338679; path=/; domain=.discord.com; HttpOnly; Secure; SameSite=None',
+    '_cfuvid=rxieN0UJPXFXxfBTVn1KmcPuM0pQzS6PHFmgxr6eT6s-1755338679345-0.0.1.1-604800000; path=/; domain=.discord.com; HttpOnly; Secure; SameSite=None'
+  ],
+  'strict-transport-security': 'max-age=31536000; includeSubDomains; preload',
+  'x-discord-features': 'oauth',
+  via: '1.1 google',
+  'alt-svc': 'h3=":443"; ma=86400',
+  'cf-cache-status': 'DYNAMIC',
+  'report-to': '{"endpoints":[{"url":"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=0Nb8DMUjpsciRYr3FdJ6cf61PC%2BlL68gMHOSfRjJ8efdCgRTh824GE13bD4MK18Y3D1bgCk5ktt22z4fQO01R%2BGIydco03eyrYqsQQ1YKfa%2FAqqKA2RBHOKs6an8"}],"group":"cf-nel","max_age":604800}',
+  nel: '{"success_fraction":0,"report_to":"cf-nel","max_age":604800}',
+  'x-content-type-options': 'nosniff',
+  'reporting-endpoints': 'csp-sentry="https://o64374.ingest.sentry.io/api/5441894/security/?sentry_key=8fbbce30bf5244ec9429546beef21870&sentry_environment=stable"',
+  'content-security-policy': "frame-ancestors 'none'; default-src https://o64374.ingest.sentry.io; report-to csp-sentry; report-uri https://o64374.ingest.sentry.io/api/5441894/security/?sentry_key=8fbbce30bf5244ec9429546beef21870&sentry_environment=stable",
+  server: 'cloudflare',
+  'cf-ray': '97001bd79a3b3a58-BOM'
+}
+Request config: { url: undefined, method: 'POST' }
+Discord auth error: Error: Discord token exchange failed: Invalid "redirect_uri" in request.
+    at DiscordAPI.exchangeCodeForToken (/home/runner/workspace/server/discord.ts:97:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async <anonymous> (/home/runner/workspace/server/routes.ts:46:22)
+Error details: Discord token exchange failed: Invalid "redirect_uri" in request.
+Stack trace: Error: Discord token exchange failed: Invalid "redirect_uri" in request.
+    at DiscordAPI.exchangeCodeForToken (/home/runner/workspace/server/discord.ts:97:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async <anonymous> (/home/runner/workspace/server/routes.ts:46:22)
+10:04:40 AM [express] GET /api/auth/status 304 in 1ms :: {"authenticated":false,"user":null}
+10:04:40 AM [express] GET /api/server/stats 304 in 1ms :: {"total":1250,"active":350,"staff":25}
+10:06:40 AM [express] GET /api/server/stats 304 in 1ms :: {"total":1250,"active":350,"staff":25}
